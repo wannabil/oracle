@@ -1,0 +1,443 @@
+# Classics Oracle source corpus.
+# Each entry: slug, title, author, tradition, tier, format (aphoristic|prose),
+# gutenberg_id (preferred) or url (fallback), optional notes.
+
+sources:
+
+  # ======================================================================
+  # TIER 1 — ship first
+  # ======================================================================
+
+  - slug: meditations
+    title: Meditations
+    author: Marcus Aurelius
+    tradition: stoic
+    tier: 1
+    format: aphoristic
+    gutenberg_id: 2680
+    translator: George Long
+
+  - slug: enchiridion
+    title: Enchiridion
+    author: Epictetus
+    tradition: stoic
+    tier: 1
+    format: aphoristic
+    gutenberg_id: 45109
+    translator: Elizabeth Carter
+
+  - slug: discourses
+    title: Discourses
+    author: Epictetus
+    tradition: stoic
+    tier: 1
+    format: prose
+    gutenberg_id: 10661
+    translator: Elizabeth Carter
+
+  - slug: seneca-letters
+    title: Letters from a Stoic (Moral Letters to Lucilius)
+    author: Seneca
+    tradition: stoic
+    tier: 1
+    format: prose
+    gutenberg_id: 56075
+    translator: Richard Mott Gummere
+
+  - slug: seneca-shortness-of-life
+    title: On the Shortness of Life
+    author: Seneca
+    tradition: stoic
+    tier: 1
+    format: prose
+    gutenberg_id: 56174
+    translator: John W. Basore
+
+  - slug: tao-te-ching
+    title: Tao Te Ching
+    author: Lao Tzu
+    tradition: eastern
+    tier: 1
+    format: aphoristic
+    gutenberg_id: 216
+    translator: James Legge
+
+  - slug: analects
+    title: Analects
+    author: Confucius
+    tradition: eastern
+    tier: 1
+    format: aphoristic
+    gutenberg_id: 3330
+    translator: James Legge
+
+  - slug: art-of-war
+    title: The Art of War
+    author: Sun Tzu
+    tradition: eastern
+    tier: 1
+    format: aphoristic
+    gutenberg_id: 132
+    translator: Lionel Giles
+
+  - slug: ecclesiastes
+    title: Ecclesiastes
+    author: Unknown (Qoheleth)
+    tradition: wisdom
+    tier: 1
+    format: aphoristic
+    gutenberg_id: 10
+    translator: KJV
+    extract_book: Ecclesiastes
+
+  - slug: proverbs
+    title: Proverbs
+    author: Unknown (attr. Solomon)
+    tradition: wisdom
+    tier: 1
+    format: aphoristic
+    gutenberg_id: 10
+    translator: KJV
+    extract_book: Proverbs
+
+  - slug: book-of-five-rings
+    title: The Book of Five Rings
+    author: Miyamoto Musashi
+    tradition: eastern
+    tier: 1
+    format: prose
+    url: https://archive.org/stream/gorinnoshothebook00musa/gorinnoshothebook00musa_djvu.txt
+    translator: Victor Harris
+
+  # ======================================================================
+  # TIER 2
+  # ======================================================================
+
+  - slug: plato-republic
+    title: The Republic
+    author: Plato
+    tradition: classical
+    tier: 2
+    format: prose
+    gutenberg_id: 1497
+    translator: Benjamin Jowett
+
+  - slug: plato-apology
+    title: Apology
+    author: Plato
+    tradition: classical
+    tier: 2
+    format: prose
+    gutenberg_id: 1656
+    translator: Benjamin Jowett
+
+  - slug: plato-phaedo
+    title: Phaedo
+    author: Plato
+    tradition: classical
+    tier: 2
+    format: prose
+    gutenberg_id: 1658
+    translator: Benjamin Jowett
+
+  - slug: plato-symposium
+    title: Symposium
+    author: Plato
+    tradition: classical
+    tier: 2
+    format: prose
+    gutenberg_id: 1600
+    translator: Benjamin Jowett
+
+  - slug: nicomachean-ethics
+    title: Nicomachean Ethics
+    author: Aristotle
+    tradition: classical
+    tier: 2
+    format: prose
+    gutenberg_id: 8438
+    translator: W. D. Ross
+
+  - slug: heraclitus-fragments
+    title: Heraclitus — Fragments
+    author: Heraclitus
+    tradition: classical
+    tier: 2
+    format: aphoristic
+    gutenberg_id: 31483
+    translator: G. T. W. Patrick
+
+  - slug: plutarch-moralia
+    title: Plutarch's Morals
+    author: Plutarch
+    tradition: classical
+    tier: 2
+    format: prose
+    gutenberg_id: 23639
+    translator: Shilleto/Goodwin
+
+  - slug: cicero-on-duties
+    title: On Duties (De Officiis)
+    author: Cicero
+    tradition: stoic
+    tier: 2
+    format: prose
+    gutenberg_id: 47001
+    translator: Walter Miller
+
+  - slug: cicero-tusculan
+    title: Tusculan Disputations
+    author: Cicero
+    tradition: stoic
+    tier: 2
+    format: prose
+    gutenberg_id: 14988
+    translator: C. D. Yonge
+
+  - slug: montaigne-essays
+    title: Essays of Montaigne
+    author: Michel de Montaigne
+    tradition: wisdom
+    tier: 2
+    format: prose
+    gutenberg_id: 3600
+    translator: Charles Cotton
+
+  - slug: the-prince
+    title: The Prince
+    author: Niccolò Machiavelli
+    tradition: wisdom
+    tier: 2
+    format: prose
+    gutenberg_id: 1232
+    translator: W. K. Marriott
+
+  - slug: pascal-pensees
+    title: Pensées
+    author: Blaise Pascal
+    tradition: wisdom
+    tier: 2
+    format: aphoristic
+    gutenberg_id: 18269
+    translator: W. F. Trotter
+
+  - slug: bhagavad-gita
+    title: The Bhagavad Gita
+    author: Vyasa (attr.)
+    tradition: eastern
+    tier: 2
+    format: aphoristic
+    gutenberg_id: 2388
+    translator: Annie Besant
+
+  - slug: dhammapada
+    title: The Dhammapada
+    author: The Buddha (attr.)
+    tradition: eastern
+    tier: 2
+    format: aphoristic
+    gutenberg_id: 2017
+    translator: F. Max Müller
+
+  - slug: rumi-masnavi
+    title: Masnavi I Ma'navi (selections)
+    author: Rumi
+    tradition: sufi
+    tier: 2
+    format: aphoristic
+    gutenberg_id: 2224
+    translator: E. H. Whinfield
+
+  - slug: hafez-divan
+    title: Divan of Hafez (selected poems)
+    author: Hafez
+    tradition: sufi
+    tier: 2
+    format: aphoristic
+    gutenberg_id: 9548
+    translator: Gertrude Bell
+
+  - slug: i-ching
+    title: The I Ching (Book of Changes)
+    author: Unknown (King Wen / Duke of Zhou)
+    tradition: eastern
+    tier: 2
+    format: aphoristic
+    gutenberg_id: 16025
+    translator: James Legge
+
+  - slug: upanishads
+    title: The Upanishads (selected)
+    author: Unknown (Vedic sages)
+    tradition: eastern
+    tier: 2
+    format: aphoristic
+    gutenberg_id: 3283
+    translator: G. R. S. Mead / J. C. Chattopadhyaya
+
+  - slug: gibran-prophet
+    title: The Prophet
+    author: Khalil Gibran
+    tradition: wisdom
+    tier: 2
+    format: aphoristic
+    gutenberg_id: 58585
+
+  # ======================================================================
+  # TIER 3
+  # ======================================================================
+
+  - slug: nietzsche-zarathustra
+    title: Thus Spake Zarathustra
+    author: Friedrich Nietzsche
+    tradition: existentialist
+    tier: 3
+    format: prose
+    gutenberg_id: 1998
+    translator: Thomas Common
+
+  - slug: nietzsche-beyond-good-evil
+    title: Beyond Good and Evil
+    author: Friedrich Nietzsche
+    tradition: existentialist
+    tier: 3
+    format: aphoristic
+    gutenberg_id: 4363
+    translator: Helen Zimmern
+
+  - slug: nietzsche-gay-science
+    title: The Joyful Wisdom (The Gay Science)
+    author: Friedrich Nietzsche
+    tradition: existentialist
+    tier: 3
+    format: aphoristic
+    gutenberg_id: 52881
+    translator: Thomas Common
+
+  - slug: nietzsche-twilight
+    title: Twilight of the Idols / The Antichrist
+    author: Friedrich Nietzsche
+    tradition: existentialist
+    tier: 3
+    format: aphoristic
+    gutenberg_id: 52263
+    translator: Anthony M. Ludovici
+
+  - slug: nietzsche-ecce-homo
+    title: Ecce Homo
+    author: Friedrich Nietzsche
+    tradition: existentialist
+    tier: 3
+    format: prose
+    gutenberg_id: 52190
+    translator: Anthony M. Ludovici
+
+  - slug: schopenhauer-wisdom
+    title: The Wisdom of Life
+    author: Arthur Schopenhauer
+    tradition: wisdom
+    tier: 3
+    format: prose
+    gutenberg_id: 10715
+    translator: T. Bailey Saunders
+
+  - slug: schopenhauer-pessimism
+    title: Studies in Pessimism
+    author: Arthur Schopenhauer
+    tradition: wisdom
+    tier: 3
+    format: prose
+    gutenberg_id: 10732
+    translator: T. Bailey Saunders
+
+  - slug: emerson-essays-first
+    title: Essays — First Series (incl. Self-Reliance)
+    author: Ralph Waldo Emerson
+    tradition: transcendentalist
+    tier: 3
+    format: prose
+    gutenberg_id: 2944
+
+  - slug: emerson-essays-second
+    title: Essays — Second Series
+    author: Ralph Waldo Emerson
+    tradition: transcendentalist
+    tier: 3
+    format: prose
+    gutenberg_id: 2945
+
+  - slug: thoreau-walden
+    title: Walden
+    author: Henry David Thoreau
+    tradition: transcendentalist
+    tier: 3
+    format: prose
+    gutenberg_id: 205
+
+  - slug: thoreau-civil-disobedience
+    title: On the Duty of Civil Disobedience
+    author: Henry David Thoreau
+    tradition: transcendentalist
+    tier: 3
+    format: prose
+    gutenberg_id: 71
+
+  - slug: james-varieties
+    title: The Varieties of Religious Experience
+    author: William James
+    tradition: wisdom
+    tier: 3
+    format: prose
+    gutenberg_id: 621
+
+  - slug: tolstoy-confession
+    title: A Confession
+    author: Leo Tolstoy
+    tradition: wisdom
+    tier: 3
+    format: prose
+    gutenberg_id: 43794
+    translator: Aylmer Maude
+
+  - slug: dostoevsky-underground
+    title: Notes from the Underground
+    author: Fyodor Dostoevsky
+    tradition: existentialist
+    tier: 3
+    format: prose
+    gutenberg_id: 600
+    translator: Constance Garnett
+
+  - slug: dostoevsky-karamazov
+    title: The Brothers Karamazov
+    author: Fyodor Dostoevsky
+    tradition: existentialist
+    tier: 3
+    format: prose
+    gutenberg_id: 28054
+    translator: Constance Garnett
+
+  - slug: whitman-leaves
+    title: Leaves of Grass
+    author: Walt Whitman
+    tradition: transcendentalist
+    tier: 3
+    format: prose
+    gutenberg_id: 1322
+
+  - slug: james-allen-thinketh
+    title: As a Man Thinketh
+    author: James Allen
+    tradition: wisdom
+    tier: 3
+    format: aphoristic
+    gutenberg_id: 4507
+
+  - slug: kierkegaard-fear-trembling
+    title: Fear and Trembling
+    author: Søren Kierkegaard
+    tradition: existentialist
+    tier: 3
+    format: prose
+    gutenberg_id: 60333
+    translator: Walter Lowrie
